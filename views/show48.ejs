@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Mostrar Vehículos - 48</title>
+</head>
+<body>
+  <h1>Vista completa de Vehículos (48)</h1>
+  <a href="/">Volver</a>
+  <table border="1" cellpadding="8" cellspacing="0" style="margin-top:10px;">
+    <thead>
+      <tr>
+        <th>ID</th><th>Marca</th><th>Modelo</th><th>Precio</th><th>Cantidad</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% if(vehiculos && vehiculos.length > 0) { %>
+        <% vehiculos.forEach(function(v){ %>
+          <tr>
+            <td><%= v.ID_VEHICULO_48 %></td>
+            <td><%= v.MARCA_48 %></td>
+            <td><%= v.MODELO_48 %></td>
+            <td><%= v.PRECIO_48 %></td>
+            <td><%= v.CANTIDAD_48 %></td>
+          </tr>
+        <% }) %>
+      <% } else { %>
+        <tr><td colspan="5">No hay vehículos</td></tr>
+      <% } %>
+    </tbody>
+  </table>
+</body>
+</html>
